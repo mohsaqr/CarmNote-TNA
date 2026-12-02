@@ -271,6 +271,10 @@ can be verified against the SHA-256 checksums below.
 <!-- releases:begin -->
 | Version | Date | File | Size | SHA-256 |
 |---|---|---|---|---|
+| 2.6.0 | 2026-12-02 | [tna-notebook_V2.6.0-full-j.html](./versions/tna-notebook_V2.6.0-full-j.html) | 1.55 MB | `49058b2503e51f9876be6d3e0b0895a078219e7721fc04e88338000c5bf99377` |
+| 2.6.0 | 2026-12-02 | [tna-notebook_V2.6.0-full-w.html](./versions/tna-notebook_V2.6.0-full-w.html) | 2.23 MB | `f3e5fcbdd47af273c2bed126af6be3ef6fe14b850a7cb306ab9d6de737b821c1` |
+| 2.6.0 | 2026-12-02 | [tna-notebook_V2.6.0-min-j.html](./versions/tna-notebook_V2.6.0-min-j.html) | 1.13 MB | `0ba86acb2ae340f0acb6e86362024d3b09bbe9a4e15884c5b5c7defb8056a54c` |
+| 2.6.0 | 2026-12-02 | [tna-notebook_V2.6.0-min-w.html](./versions/tna-notebook_V2.6.0-min-w.html) | 1.82 MB | `9a232ca26a5cae3500f86477e1c8cb8ef7528ab9efa4976f5edb5b916a381db9` |
 | 2.5.6 | 2026-11-20 | [tna-notebook_V2.5.6-full-j.html](./versions/tna-notebook_V2.5.6-full-j.html) | 1.50 MB | `c0c2c3597260df38e81b92a19aa815b5d1218f44fab5c218f3abdb2e2ebb548f` |
 | 2.5.6 | 2026-11-20 | [tna-notebook_V2.5.6-full-w.html](./versions/tna-notebook_V2.5.6-full-w.html) | 2.19 MB | `a470a4d9e4fef621180f901159d43366b22501c532790838f90b184c696bf84c` |
 | 2.5.6 | 2026-11-20 | [tna-notebook_V2.5.6-min-j.html](./versions/tna-notebook_V2.5.6-min-j.html) | 1.10 MB | `c2983159f031aec2b5272467220dae39817c135590d2ff811735e6ed0d83a6d1` |
